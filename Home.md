@@ -19,8 +19,4 @@ I implemented default settings into the script that should cover the needs of a 
 RLV_enabledSeats=* (this means that every seat in your build is RLV enabled, please see [[Global options]])<br/>
 rlvBaseRestrictions: @unsit=n/@sittp=n/@tploc=n/@tplure=n/@tplm=n/@acceptpermission=add/@editobj:%MYKEY%=add (please see [[Link messages]])
 
-
-
-
-
-[flowchart](http://www.some-server.de/nPoseRLVPlugin/nPoseRLVPlugin.png) 
+To be continued ...
