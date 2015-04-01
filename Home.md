@@ -4,13 +4,16 @@ The RLV plugin shipped with the Gecko Release of nPose has a few drawbacks that 
 A code design that is clean, covers (almost) any situation and that is easy to use for builders and users.
 ## Backward compatibility?
 No. You can't simply replace the RLV plugins in existing builds.<br/>
-As I designed the new logic I came to a point that was worth to implement but would break the backward compatibility. I talked with Howard (the maintainer of nPose) about it and he said that he would be willing to ship both, the old and the new RLV plugin. So I decided to get rid of outdated customs and practices completly. But do not scare, you will see that it will very easy to implement the new RLV plugin into your build.
-# Enable RLV in your builds
-Simply drop the RLV Core plugin into your build. Done.
+As I designed the new logic I came to a point that was worth to implement but would break the backward compatibility. I talked with Howard (the maintainer of nPose) about it and he said that he would be willing to ship both, the old RLV plugin and the new RLV+ plugin. So I decided to get rid of outdated customs and practices completly. But do not scare, you will see that it will very easy to implement the new RLV+ plugin into your build.
+# Enable RLV+ in your builds
+1. Drop the "nPose RLV+ Core" plugin into your build.
+1. Add a NC called "BTN:-RLV-" with the following content:<br/>
+LINKMSG|-8000|showmenu,%AVKEY%
+1. If you want your user to be able to add additional restrictions to a victim via menu, then also drop the "nPose RLV+ RestrictionsMenu" script into your build.
 
-If you want your user to be able to add additional restrictions to a victim via menu, then also drop the RLV RestrictionsMenu script into your build.
+DONE.
 
-So how could this could work out of the box?<br/>
+So how could this could work almost out of the box?<br/>
 I implemented default settings into the script that should cover the needs of a huge amount of RLV enabled furnitures. You can of course change theses settings if they don't match your build. In detail the most important settings are:
 
 RLV_enabledSeats=* (this means that every seat in your build is RLV enabled, please see [[Global options]])<br/>
