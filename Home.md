@@ -8,7 +8,7 @@ As I designed the new logic I came to a point that was worth to implement but wo
 # Enable RLV+ in your builds
 1. Drop the "nPose RLV+ Core" plugin into your build.
 1. Add a NC called "BTN:-RLV-" with the following content:<br/>
-LINKMSG|-8000|showmenu,%AVKEY%
+LINKMSG|-8000|showMenu,%AVKEY%
 1. If you want your user to be able to add additional restrictions to a victim via menu, then also drop the "nPose RLV+ RestrictionsMenu" script into your build.
 
 DONE.
