@@ -14,16 +14,17 @@ The Range from -8000 to -8050 is assigned to the RLV+ plugins. So don't use them
 # RLV_CORE
 | cmd | target| params |
 | --- | --- | --- |
-| showMenu | AvatarUuid<br/>%AVKEY%<sup>[1]</sup><br/>%VICTIM% | - |
+| showMenu | AvatarUuid<br/>%AVKEY%<sup>[1]</sup><br/>%VICTIM% | the menu name:<br/> empty or "main": The main Menu<br/>"victims": the vicitim select menu<br/>"capture": the capture menu<br/>"timer": the timer menu|
 | rlvCommand | AvatarUuid<br/>%AVKEY%<sup>[1]</sup><br/>%VICTIM% | the RLV command to be send, replace the pipe symbol ("&#124;") with an slash ("/")<br/>DO NOT USE THE FOLLOWING COMMANDS (IN ANY VARIATION):<br/>!release, @clear, @unsit<br/>Avoid to use the following commands (these commands should be used in your rlvBaseRestrictions instead):<br/>@unsit, @sittp, @tploc, @tplure, @tplm<br/>|
 | release | AvatarUuid<br/>%AVKEY%<sup>[1]</sup><br/>%VICTIM% | - |
 | unsit | AvatarUuid<br/>%AVKEY%<sup>[1]</sup><br/>%VICTIM% | - |
 | addTime | AvatarUuid<br/>%AVKEY%<sup>[1]</sup><br/>%VICTIM% | time in seconds |
 | resetTime | AvatarUuid<br/>%AVKEY%<sup>[1]</sup><br/>%VICTIM% | - |
-| read | empty | a NC name with the rlvBaseRestrictions<sup>[2]</sup>
+| setSelectedVictim | AvatarUuid<br/>%AVKEY%<sup>[1]</sup><br/>%VICTIM%<sup>[3]</sup> | - |
+| read | empty | a NC name with the rlvBaseRestrictions<sup>[2]</sup> |
 [1]: %AVKEY% can only be used in a LINKMSG/SATMSG/NOTSATMSG<br/>
-[2]: defaut rlvBaseRestrictions are set to:<br/>
-@unsit=n/@sittp=n/@tploc=n/@tplure=n/@tplm=n/@acceptpermission=add/@editobj:%MYKEY%=add
+[2]: defaut rlvBaseRestrictions are set to:<br/>@unsit=n/@sittp=n/@tploc=n/@tplure=n/@tplm=n/@acceptpermission=add/@editobj:%MYKEY%=add<br/>
+[3]: doesn't make much sense
 
 # RLV_RESTRICTIONS_MENU
 | cmd | receiver | params |
