@@ -15,6 +15,7 @@ The Range from -8000 to -8050 is assigned to the RLV+ plugins. So don't use them
 
 ## listened by `RLV+ Menu` or `RLV+ Core`
 | Name                    | num     | str                                            | id              | description                                                           |
+| ----------------------- | ------- | ---------------------------------------------- | --------------- | --------------------------------------------------------------------- |
 | `CHANGE_SELECTED_VICTIM`| `-237`  | `AvatarUuid`                                   | -               | select a new victim                 |
 | `OPTIONS`               | `-240`  | ``                                             | -               | |
 | `DIALOG_RESPONSE`       | `-901`  | ``                                             | `dialodId`      | |
