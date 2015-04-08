@@ -1,0 +1,1 @@
+Information applies to nPose RLV+ V0.30
