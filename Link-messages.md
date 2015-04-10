@@ -8,6 +8,7 @@ The Range from -8000 to -8050 is assigned to the RLV+ plugins. So don't use them
 | `UPDATE_VICTIMS_LIST`   | `-238`  | `AvatarUuid, Timer, RelayStatus, ....`         | -               | a CSV List of the current victims, updated by `RLV+ Core`             |
 | `OPTIONS`               | `-240`  | [[global options]]                             | -               |                                      |
 | `DOMENU`                | `-800`  | `nPose Path`                                   | `AvatarUuid`    | dialog control back to npose             |
+| `EXTERNAL_MENU_BUTTON`? | `-802`  | `nPose Path`                                   | `AvatarUuid`    | a button with a trailing "-" sign is pressed |
 | `DIALOG`                | `-900`  | `a long list of params`                        | `dialodId`      | tell nPose to show an dialog                |
 | `DIALOG_RESPONSE`       | `-901`  | `a long list of params`                        | `dialodId`      | |
 | `RLV_MENU_COMMAND`      | `-8000` | `cmd,target,params`                            | -               | sends a cmd to the `RLV+ Core` plugin                                 |
