@@ -20,7 +20,7 @@ The Range from -8000 to -8050 is assigned to the RLV+ plugins. So don't use them
 
 # RLV_MENU_COMMAND
 
-| cmd        | receiver                    | params |
+| cmd        | target                      | params |
 | ---------- | --------------------------- | ------ |
 | `showMenu` | `AvatarUuid`<br/> `%AVKEY%` | -      |
 
