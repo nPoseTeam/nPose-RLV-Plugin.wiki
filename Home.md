@@ -15,7 +15,7 @@ As I designed the new logic I came to a point that was worth to implement but wo
   * `nPose RLV+ Core`
   * `nPose RLV+ Menu` (if you want to use a the menu)
 1. Add a NC called `BTN:-RLV-` with the following content:<br/>
-`LINKMSG|-8000|showMenu,%AVKEY%`
+`LINKMSG|-8000|showMenu,%AVKEY%,%CARDNAME%`
 
 DONE.
 

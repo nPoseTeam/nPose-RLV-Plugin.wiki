@@ -19,9 +19,9 @@ The Range from -8000 to -8050 is assigned to the RLV+ plugins. So don't use them
 
 # RLV_MENU_COMMAND
 
-| cmd        | target                      | params                 | example                                               |
-| ---------- | --------------------------- | ---------------------- | ----------------------------------------------------- |
-| `showMenu` | `AvatarUuid`<br/> `%AVKEY%` | `basePath[,localPath]` | `LINKMSG -8000|showMenu,%AVKEY%,Main:Utilities:-RLV-` |
+| cmd        | target                      | params                                | example                                     |
+| ---------- | --------------------------- | ------------------------------------- | ------------------------------------------- |
+| `showMenu` | `AvatarUuid`<br/> `%AVKEY%` | `%CARDNAME%(or basePath)[,localPath]` | `LINKMSG -8000|showMenu,%AVKEY%,%CARDNAME%` |
 
 # RLV_CORE_COMMAND
 
