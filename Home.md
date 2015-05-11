@@ -45,7 +45,7 @@ DEFAULT NC:<br/>
 
 This means that after he sits down on your build a timer (5 minutes = 300 seconds) will be started and after the timer triggers, your victim will be released.
 
-## Making your build an "Automatic" Trap
+## Making your build an "active" Trap
 With this setup you will be trapped automaticly if you come to close to your build. Simply add a trapRange to your build. For example:
 
 DEFAULT NC:<br/>
@@ -55,7 +55,7 @@ DEFAULT NC:<br/>
 Sometimes it may be useful to also start a timer if your victim is grabbed via the capture menu. To do so you can add a Grab Timer. Example:
 
 DEFAULT NC:<br/>
-`LINKMSG|-240|RLV_trapTimer=300`
+`LINKMSG|-240|RLV_grabTimer=300`
 
 
 To be continued ...
