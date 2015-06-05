@@ -2,18 +2,19 @@
 The Range from -8000 to -8050 is assigned to the RLV+ plugins. So don't use them in your own scripts.
 
 ## used by `RLV+ Menu` or `RLV+ Core`
-| Name                    | num     | str                                            | id              | description                                                           |
-| ----------------------- | ------- | ---------------------------------------------- | --------------- | --------------------------------------------------------------------- |
-| `CHANGE_SELECTED_VICTIM`| `-237`  | `AvatarUuid`                                   | -               | is send by `RLV+ Menu` if the selected victim changes                 |
-| `UPDATE_VICTIMS_LIST`   | `-238`  | `AvatarUuid, Timer, RelayStatus, ....`         | -               | a CSV List of the current victims, updated by `RLV+ Core`             |
-| `OPTIONS`               | `-240`  | [[global options]]                             | -               |                                      |
-| `DOMENU`                | `-800`  | `nPose Path`                                   | `AvatarUuid`    | dialog control back to npose             |
-| `DIALOG`                | `-900`  | `a long list of params`                        | `dialodId`      | tell nPose to show an dialog                |
-| `DIALOG_RESPONSE`       | `-901`  | `a long list of params`                        | `dialodId`      | |
-| `RLV_MENU_COMMAND`      | `-8000` | `cmd,target,params`                            | -               | sends a cmd to the `RLV+ Core` plugin                                 |
-| `RLV_CORE_COMMAND`      | `-8010` | `cmd,target,params`                            | -               | sends a cmd to the `RLV+ Menu` plugin                     |
-| `MEM_USAGE`             | `34334` | ``                                             | -               | |
-| `SEAT_UPDATE`           | `35353` | `a long list of params`                        | -               | |
+| Name                        | num     | str                                               | id              | description                                                                             |
+| --------------------------- | ------- | ------------------------------------------------- | --------------- | --------------------------------------------------------------------------------------- |
+| `OPTIONS`                   | `-240`  | [[global options]]                                | -               |                                      |
+| `DOMENU`                    | `-800`  | `nPose Path`                                      | `AvatarUuid`    | dialog control back to npose             |
+| `USER_PERMISSION_UPDATE`    | `-806`  | `"rlvVictim","list",AvatarUUIDs seperated by "|"` | -               | used to propagate the `rlvVictim` Permission to nPoseMenu |
+| `DIALOG`                    | `-900`  | `a long list of params`                           | `dialodId`      | tell nPose to show an dialog                |
+| `DIALOG_RESPONSE`           | `-901`  | `a long list of params`                           | `dialodId`      | |
+| `RLV_MENU_COMMAND`          | `-8000` | `cmd,target,params`                               | -               | sends a cmd to the `RLV+ Core` plugin                                 |
+| `RLV_CORE_COMMAND`          | `-8010` | `cmd,target,params`                               | -               | sends a cmd to the `RLV+ Menu` plugin                     |
+| `RLV_CHANGE_SELECTED_VICTIM`| `-8012` | `AvatarUuid`                                      | -               | can be used to change the selected victim. The new victim has to be in the victims list |
+| `RLV_VICTIMS_LIST_UPDATE`   | `-8013` | `AvatarUuid, Timer, RelayStatus, ....`            | -               | a CSV List of the current victims, updated by `RLV+ Core`             |
+| `MEM_USAGE`                 | `34334` | ``                                                | -               | |
+| `SEAT_UPDATE`               | `35353` | `a long list of params`                           | -               | |
 
 
 
