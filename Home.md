@@ -9,7 +9,7 @@
   * `nPose RLV+ Core`
   * `nPose RLV+ Menu` (if you want to use a the menu)
 1. Add a NC called `SET:RLV` with the following content:<br/>
-RLV+ Plugin:`PLUGINMENU|nPose_RLV+`
+`PLUGINMENU|nPose_RLV+`
 
 DONE.
 
