@@ -1,4 +1,4 @@
-global options can be set via a `LINKMSG` (num:=-240) in the `DEFAULT` and/or `SET` NC
+global options can be set via the `OPTION` command ([OPTION](https://github.com/nPoseTeam/nPose-V3/wiki/NC-Contents#option)) in the `.init` and/or `SET` NC. 
 
 | name                | type                 | default | range                  | version | example                | description                                                                                                                    |
 | ------------------- | -------------------- | ------- | ---------------------- | ------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
