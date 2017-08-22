@@ -1,4 +1,4 @@
-global options can be set via the `OPTION` command ([OPTION](https://github.com/nPoseTeam/nPose-V3/wiki/NC-Contents#option)) in the `.init` and/or `SET` NC. 
+global options can be set via the [OPTION](https://github.com/nPoseTeam/nPose-V3/wiki/NC-Contents#option) command in the `.init` and/or `SET` NC. 
 
 | name                | type                 | default | range                  | version | example                | description                                                                                                                    |
 | ------------------- | -------------------- | ------- | ---------------------- | ------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
