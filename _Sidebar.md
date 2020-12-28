@@ -1,6 +1,6 @@
 # Table of contents
 
-[[nPose RLV+ V1.00 (nPose 3)|home]]
+[[nPose RLV+ V1.00 (nPose 3+)|home]]
 * [[Global options]]
 * [[Link messages]]
 * [[User Defined Permissions (UDP)]]
