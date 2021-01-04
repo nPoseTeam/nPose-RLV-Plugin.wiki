@@ -22,7 +22,7 @@ What can you expect?
   * If someone sits down voluntary on any seat, RLV restrictions are applied to him, so he is not able to unsit in any way (without safewording).
   * A recapture after logout/login, if possible and if the RLV Relay supports it (this should almost be the case)
 
-So how could this could work almost out of the box?<br/>
+So how could this work almost out of the box?<br/>
 I implemented default settings into the script that should cover the needs of a huge amount of RLV enabled furnitures. You can of course change theses settings if they don't match your build. In detail the most important settings are:
 
 `RLV_enabledSeats=*` (this means that every seat in your build is RLV enabled, please see [[Global options]])<br/>
